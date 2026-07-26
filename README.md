@@ -4,7 +4,17 @@ Webカメラで撮影したゲル内の黒点マーカーを追跡し、黒点�
 
 処理の詳しい説明、各設定の意味、現在の限界と改善候補は [HOW_IT_WORKS.md](HOW_IT_WORKS.md) を参照してください。
 
-## 起動
+公開デモサイト: [https://akirayou.net/gelforceOne2026/](https://akirayou.net/gelforceOne2026/)
+
+## 先行研究 GelForce との関係と引用
+
+GelForce One は、館研究室（Tachi Lab）による先行研究 **GelForce** を見て作った簡易版です。黒点検出と変形の可視化を試すために機能を大幅に省略してます。GelForce と同等のセンサー、あるいはその後継実装ではありません。
+
+先行研究の GelForce は、透明な弾性体の異なる深さに置いた赤・青二層のマーカーをカラー CCD で撮影し、マーカー変位と弾性体のモデルから、力の大きさと方向を含む力ベクトル分布（surface traction field）を求める方式です。[館研究室のプロジェクト説明](https://tachilab.org/old/modules/projects/gelforce.html)および次の論文を参照してください。
+
+> Kazuto Kamiyama, Hiroyuki Kajimoto, Kevin Vlack, Naoki Kawakami, Terukazu Mizota, and Susumu Tachi. “GelForce.” *ACM SIGGRAPH 2004 Emerging Technologies*, 2004. DOI: [10.1145/1186155.1186161](https://doi.org/10.1145/1186155.1186161).
+
+### 起動
 
 カメラAPIは `localhost` または HTTPS でしか利用できません。このフォルダをローカルHTTPサーバーで配信して `index.html` を開いてください。カメラの開始後、**調整・初期登録**で黒点だけが検出されるように値を調整し、静荷重のない状態で **初期登録** を実行します。
 
